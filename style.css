@@ -87,6 +87,11 @@ details ul{columns:2 320px;font-size:14px;margin:12px 0 0;padding-left:18px}
 .defn{background:var(--paper);border-left:3px solid var(--accent);padding:10px 14px;border-radius:0 8px 8px 0;font-size:14px;margin:4px 0 10px}
 .dlist{list-style:none;padding:0;margin:8px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px 12px}
 .told p{margin:0 0 8px}.told p:last-child{margin:0}
+.ico{display:inline-block;vertical-align:-0.15em;flex:none}
+.ico-nav{width:15px;height:15px;margin-right:5px;vertical-align:-3px}
+.ico-nav g{stroke-width:6}
+.ico-card{width:22px;height:22px;margin-right:8px;vertical-align:-4px}
+.ico-title{width:.9em;height:.9em;margin-right:12px;vertical-align:-0.1em}
 .told{background:#fff;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:0 12px 12px 0;padding:14px 18px;margin:26px 0 0;max-width:820px;font-size:16px}
 .note{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-top:22px;font-size:15px}
 .sl{margin:14px 0 18px;max-width:560px}
