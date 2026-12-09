@@ -88,7 +88,8 @@ details ul{columns:2 320px;font-size:14px;margin:12px 0 0;padding-left:18px}
 .dlist{list-style:none;padding:0;margin:8px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px 12px}
 .told p{margin:0 0 8px}.told p:last-child{margin:0}
 .ico{display:inline-block;vertical-align:-0.15em;flex:none}
-.ico-nav{width:21px;height:21px;margin-right:6px;vertical-align:-5px}
+.ico-nav{width:21px;height:21px;margin-right:6px;vertical-align:0}
+nav.domains a{display:inline-flex;align-items:center}
 .ico-nav g{stroke-width:5}
 .ico-card{width:22px;height:22px;margin-right:8px;vertical-align:-4px}
 .ico-title{width:.9em;height:.9em;margin-right:12px;vertical-align:-0.1em}
