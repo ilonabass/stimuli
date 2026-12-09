@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Video · Study stimuli</title>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="top"><div class="wrap"><a class="home" href="index.html">Study stimuli</a>
+<nav class="domains"><a href="multiplication.html">Example: Multiplication</a><a href="apology.html">Apology</a><a href="empathy.html">Empathy</a><a href="riddle.html">Riddles</a><a href="pleasantries.html">Pleasantries</a><a href="navigation.html">Navigation</a><a href="routine.html">Routine</a><a href="measures.html">Measures</a></nav></div></header>
+<main class="wrap">
+
+<section style="margin-top:44px">
+<h1 id="w-title" style="font-size:24px">Video</h1>
+<figure style="max-width:960px"><video id="w-video" controls playsinline preload="metadata"></video></figure>
+<p class="small" id="w-msg"></p>
+</section>
+<script>
+(function(){
+  var src=decodeURIComponent(location.hash.slice(1));
+  var v=document.getElementById('w-video'), t=document.getElementById('w-title');
+  if(/^media\/[a-z]+\/[A-Za-z0-9_]+\.mp4$/.test(src)){
+    var name=src.split('/').pop();
+    t.textContent=name; document.title=name;
+    v.poster=src.replace(/\.mp4$/,'_poster.jpg'); v.src=src;
+  } else {
+    v.style.display='none';
+    document.getElementById('w-msg').textContent='No video selected. Go back and choose a video from a study page.';
+  }
+})();
+</script>
+</main>
+<footer><div class="wrap">Stimuli for anonymous peer review. Videos play in the browser; right-click a video to save it.</div></footer>
+</body></html>
